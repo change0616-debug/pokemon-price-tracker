@@ -8671,19 +8671,15 @@
     "rarity": "Ultra Rare",
     "yen_increase_30d": 7796,
     "checked_date": "2026-12-04",
-    "old_price": 149.79,
+    "old_price": 117.36,
     "new_price": 210.75,
-    "change_pct": 40.7,
+    "change_pct": 79.6,
     "change_pct_30d": 30.0,
     "old_price_30d": 162.13,
     "old_date_30d": "2026-10-16",
-    "old_date": "2026-08-26",
-    "trend": "spike",
+    "old_date": "2026-09-16",
+    "trend": "mixed",
     "chart": [
-      {
-        "date": "2026-08-26",
-        "price": 149.79
-      },
       {
         "date": "2026-09-16",
         "price": 117.36
@@ -10464,5 +10460,76 @@
     "sales_count_90d": 62,
     "sales_count_30d": 10,
     "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/509983_in_200x200.jpg"
+  },
+  "キュウコン|japan": {
+    "character": "キュウコン",
+    "market": "日本版",
+    "market_key": "japan",
+    "card_name": "Ninetales",
+    "set_name": "Expansion Pack",
+    "rarity": "Holo Rare",
+    "yen_increase_30d": 80496,
+    "checked_date": "2026-12-04",
+    "old_price": 1600.0,
+    "new_price": 1400.0,
+    "change_pct": -12.5,
+    "change_pct_30d": 55.9,
+    "old_price_30d": 898.0,
+    "old_date_30d": "2026-10-28",
+    "old_date": "2026-08-31",
+    "trend": "unknown",
+    "chart": [
+      {
+        "date": "2026-08-31",
+        "price": 1600.0
+      },
+      {
+        "date": "2026-09-15",
+        "price": 1325.0
+      },
+      {
+        "date": "2026-09-26",
+        "price": 1120.0
+      },
+      {
+        "date": "2026-09-27",
+        "price": 1200.0
+      },
+      {
+        "date": "2026-10-09",
+        "price": 1704.0
+      },
+      {
+        "date": "2026-10-15",
+        "price": 1500.0
+      },
+      {
+        "date": "2026-10-22",
+        "price": 1111.15
+      },
+      {
+        "date": "2026-10-26",
+        "price": 985.0
+      },
+      {
+        "date": "2026-10-28",
+        "price": 898.0
+      },
+      {
+        "date": "2026-11-09",
+        "price": 1320.0
+      },
+      {
+        "date": "2026-11-20",
+        "price": 1200.0
+      },
+      {
+        "date": "2026-12-02",
+        "price": 1400.0
+      }
+    ],
+    "sales_count_90d": 11,
+    "sales_count_30d": 3,
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/575612_in_200x200.jpg"
   }
 }
