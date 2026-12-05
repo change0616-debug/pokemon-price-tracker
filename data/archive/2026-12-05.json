@@ -9,7 +9,7 @@
   "watchlist_min_yen_increase_30d": 3000,
   "watchlist_min_sales_count_30d": 3,
   "usd_jpy_rate": 161.05,
-  "checked_characters": 40,
+  "checked_characters": 60,
   "total_characters": 301,
   "stopped_early": false,
   "psa10_data_found": true,
@@ -2094,6 +2094,53 @@
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/178837_in_200x200.jpg"
     },
     {
+      "character": "ヌマクロー",
+      "market": "日本版",
+      "market_key": "japan",
+      "card_name": "Marshtomp - 004/019",
+      "set_name": "Mudkip Constructed Starter Deck",
+      "rarity": "None",
+      "yen_increase": 33176,
+      "checked_date": "2026-12-05",
+      "old_price": 93.0,
+      "new_price": 299.0,
+      "change_pct": 221.5,
+      "change_pct_30d": 63.8,
+      "old_price_30d": 182.5,
+      "old_date_30d": "2026-10-24",
+      "old_date": "2026-09-22",
+      "trend": "mixed",
+      "chart": [
+        {
+          "date": "2026-09-22",
+          "price": 93.0
+        },
+        {
+          "date": "2026-10-09",
+          "price": 186.25
+        },
+        {
+          "date": "2026-10-12",
+          "price": 107.5
+        },
+        {
+          "date": "2026-10-15",
+          "price": 550.0
+        },
+        {
+          "date": "2026-10-24",
+          "price": 182.5
+        },
+        {
+          "date": "2026-12-03",
+          "price": 299.0
+        }
+      ],
+      "sales_count_90d": 6,
+      "sales_count_30d": 1,
+      "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/613991_in_200x200.jpg"
+    },
+    {
       "character": "デンリュウ",
       "market": "海外(英語版)",
       "market_key": "overseas",
@@ -2818,6 +2865,141 @@
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/84270_in_200x200.jpg"
     },
     {
+      "character": "ニドキング",
+      "market": "海外(英語版)",
+      "market_key": "overseas",
+      "card_name": "Nidoking BREAK",
+      "set_name": "XY - Evolutions",
+      "rarity": "Rare BREAK",
+      "yen_increase": 29297,
+      "checked_date": "2026-12-05",
+      "old_price": 92.0,
+      "new_price": 273.91,
+      "change_pct": 197.7,
+      "change_pct_30d": -15.7,
+      "old_price_30d": 325.0,
+      "old_date_30d": "2026-11-03",
+      "old_date": "2026-09-06",
+      "trend": "mixed",
+      "chart": [
+        {
+          "date": "2026-08-29",
+          "price": 200.0
+        },
+        {
+          "date": "2026-08-30",
+          "price": 98.0
+        },
+        {
+          "date": "2026-09-03",
+          "price": 140.0
+        },
+        {
+          "date": "2026-09-06",
+          "price": 92.0
+        },
+        {
+          "date": "2026-09-23",
+          "price": 144.99
+        },
+        {
+          "date": "2026-09-24",
+          "price": 144.99
+        },
+        {
+          "date": "2026-09-26",
+          "price": 139.95
+        },
+        {
+          "date": "2026-09-27",
+          "price": 140.0
+        },
+        {
+          "date": "2026-09-28",
+          "price": 130.0
+        },
+        {
+          "date": "2026-09-29",
+          "price": 119.0
+        },
+        {
+          "date": "2026-09-30",
+          "price": 113.5
+        },
+        {
+          "date": "2026-10-06",
+          "price": 199.0
+        },
+        {
+          "date": "2026-10-07",
+          "price": 225.62
+        },
+        {
+          "date": "2026-10-08",
+          "price": 203.1
+        },
+        {
+          "date": "2026-10-09",
+          "price": 330.0
+        },
+        {
+          "date": "2026-10-10",
+          "price": 219.0
+        },
+        {
+          "date": "2026-10-13",
+          "price": 289.99
+        },
+        {
+          "date": "2026-10-16",
+          "price": 200.0
+        },
+        {
+          "date": "2026-10-22",
+          "price": 350.0
+        },
+        {
+          "date": "2026-10-26",
+          "price": 186.0
+        },
+        {
+          "date": "2026-10-28",
+          "price": 383.33
+        },
+        {
+          "date": "2026-10-29",
+          "price": 189.09
+        },
+        {
+          "date": "2026-10-30",
+          "price": 350.0
+        },
+        {
+          "date": "2026-11-03",
+          "price": 325.0
+        },
+        {
+          "date": "2026-11-08",
+          "price": 384.0
+        },
+        {
+          "date": "2026-11-09",
+          "price": 300.0
+        },
+        {
+          "date": "2026-11-15",
+          "price": 389.99
+        },
+        {
+          "date": "2026-11-23",
+          "price": 273.91
+        }
+      ],
+      "sales_count_90d": 31,
+      "sales_count_30d": 4,
+      "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/124059_in_200x200.jpg"
+    },
+    {
       "character": "ラプラス",
       "market": "日本版",
       "market_key": "japan",
@@ -3387,155 +3569,20 @@
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/165726_in_200x200.jpg"
     },
     {
-      "character": "ニドキング",
-      "market": "海外(英語版)",
-      "market_key": "overseas",
-      "card_name": "Nidoking BREAK",
-      "set_name": "XY - Evolutions",
-      "rarity": "Rare BREAK",
-      "yen_increase": 28065,
-      "checked_date": "2026-11-29",
-      "old_price": 98.0,
-      "new_price": 273.91,
-      "change_pct": 179.5,
-      "change_pct_30d": -21.7,
-      "old_price_30d": 350.0,
-      "old_date_30d": "2026-10-30",
-      "old_date": "2026-08-30",
-      "trend": "mixed",
-      "chart": [
-        {
-          "date": "2026-08-29",
-          "price": 200.0
-        },
-        {
-          "date": "2026-08-30",
-          "price": 98.0
-        },
-        {
-          "date": "2026-09-03",
-          "price": 140.0
-        },
-        {
-          "date": "2026-09-06",
-          "price": 92.0
-        },
-        {
-          "date": "2026-09-23",
-          "price": 144.99
-        },
-        {
-          "date": "2026-09-24",
-          "price": 144.99
-        },
-        {
-          "date": "2026-09-26",
-          "price": 139.95
-        },
-        {
-          "date": "2026-09-27",
-          "price": 140.0
-        },
-        {
-          "date": "2026-09-28",
-          "price": 130.0
-        },
-        {
-          "date": "2026-09-29",
-          "price": 119.63
-        },
-        {
-          "date": "2026-09-30",
-          "price": 113.5
-        },
-        {
-          "date": "2026-10-06",
-          "price": 199.0
-        },
-        {
-          "date": "2026-10-07",
-          "price": 225.81
-        },
-        {
-          "date": "2026-10-08",
-          "price": 203.5
-        },
-        {
-          "date": "2026-10-09",
-          "price": 330.0
-        },
-        {
-          "date": "2026-10-10",
-          "price": 219.0
-        },
-        {
-          "date": "2026-10-13",
-          "price": 289.99
-        },
-        {
-          "date": "2026-10-16",
-          "price": 200.0
-        },
-        {
-          "date": "2026-10-22",
-          "price": 350.0
-        },
-        {
-          "date": "2026-10-26",
-          "price": 186.0
-        },
-        {
-          "date": "2026-10-28",
-          "price": 383.33
-        },
-        {
-          "date": "2026-10-29",
-          "price": 189.89
-        },
-        {
-          "date": "2026-10-30",
-          "price": 350.0
-        },
-        {
-          "date": "2026-11-03",
-          "price": 325.0
-        },
-        {
-          "date": "2026-11-08",
-          "price": 384.0
-        },
-        {
-          "date": "2026-11-09",
-          "price": 300.0
-        },
-        {
-          "date": "2026-11-15",
-          "price": 389.99
-        },
-        {
-          "date": "2026-11-23",
-          "price": 273.91
-        }
-      ],
-      "sales_count_90d": 32,
-      "sales_count_30d": 6,
-      "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/124059_in_200x200.jpg"
-    },
-    {
       "character": "エアームド",
       "market": "海外(英語版)",
       "market_key": "overseas",
       "card_name": "Skarmory",
       "set_name": "Neo Revelation",
       "rarity": "Rare",
-      "yen_increase": 67565,
-      "checked_date": "2026-11-29",
+      "yen_increase": 68205,
+      "checked_date": "2026-12-05",
       "old_price": 236.5,
       "new_price": 660.0,
       "change_pct": 179.1,
-      "change_pct_30d": -34.0,
-      "old_price_30d": 1000.0,
-      "old_date_30d": "2026-10-09",
+      "change_pct_30d": 0.0,
+      "old_price_30d": 660.0,
+      "old_date_30d": "2026-11-02",
       "old_date": "2026-09-13",
       "trend": "mixed",
       "chart": [
@@ -3549,7 +3596,7 @@
         },
         {
           "date": "2026-10-02",
-          "price": 397.62
+          "price": 397.44
         },
         {
           "date": "2026-10-07",
@@ -3565,7 +3612,7 @@
         }
       ],
       "sales_count_90d": 6,
-      "sales_count_30d": 1,
+      "sales_count_30d": 0,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/89233_in_200x200.jpg"
     },
     {
@@ -3716,45 +3763,6 @@
       "sales_count_90d": 7,
       "sales_count_30d": 0,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/608282_in_200x200.jpg"
-    },
-    {
-      "character": "ヌマクロー",
-      "market": "日本版",
-      "market_key": "japan",
-      "card_name": "Marshtomp",
-      "set_name": "CP4: Premium Champion Pack",
-      "rarity": "None",
-      "yen_increase": 14598,
-      "checked_date": "2026-11-29",
-      "old_price": 54.5,
-      "new_price": 146.0,
-      "change_pct": 167.9,
-      "change_pct_30d": 12.4,
-      "old_price_30d": 129.95,
-      "old_date_30d": "2026-09-28",
-      "old_date": "2026-09-01",
-      "trend": "mixed",
-      "chart": [
-        {
-          "date": "2026-09-01",
-          "price": 54.5
-        },
-        {
-          "date": "2026-09-20",
-          "price": 32.0
-        },
-        {
-          "date": "2026-09-28",
-          "price": 129.95
-        },
-        {
-          "date": "2026-11-09",
-          "price": 146.0
-        }
-      ],
-      "sales_count_90d": 6,
-      "sales_count_30d": 2,
-      "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/605524_in_200x200.jpg"
     },
     {
       "character": "マッギョ",
@@ -4190,73 +4198,6 @@
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/602845_in_200x200.jpg"
     },
     {
-      "character": "イワーク",
-      "market": "海外(英語版)",
-      "market_key": "overseas",
-      "card_name": "Onix GX",
-      "set_name": "Hidden Fates",
-      "rarity": "Ultra Rare",
-      "yen_increase": 11973,
-      "checked_date": "2026-11-29",
-      "old_price": 49.45,
-      "new_price": 124.5,
-      "change_pct": 151.8,
-      "change_pct_30d": 24.5,
-      "old_price_30d": 100.0,
-      "old_date_30d": "2026-10-30",
-      "old_date": "2026-09-09",
-      "trend": "sustained",
-      "chart": [
-        {
-          "date": "2026-09-09",
-          "price": 49.45
-        },
-        {
-          "date": "2026-09-20",
-          "price": 44.5
-        },
-        {
-          "date": "2026-09-29",
-          "price": 82.99
-        },
-        {
-          "date": "2026-10-11",
-          "price": 68.83
-        },
-        {
-          "date": "2026-10-15",
-          "price": 79.06
-        },
-        {
-          "date": "2026-10-18",
-          "price": 85.0
-        },
-        {
-          "date": "2026-10-24",
-          "price": 85.0
-        },
-        {
-          "date": "2026-10-28",
-          "price": 95.0
-        },
-        {
-          "date": "2026-10-30",
-          "price": 100.0
-        },
-        {
-          "date": "2026-11-14",
-          "price": 80.0
-        },
-        {
-          "date": "2026-11-23",
-          "price": 124.5
-        }
-      ],
-      "sales_count_90d": 13,
-      "sales_count_30d": 4,
-      "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/197680_in_200x200.jpg"
-    },
-    {
       "character": "ビクティニ",
       "market": "海外(英語版)",
       "market_key": "overseas",
@@ -4364,49 +4305,6 @@
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/234039_in_200x200.jpg"
     },
     {
-      "character": "ムウマージ",
-      "market": "日本版",
-      "market_key": "japan",
-      "card_name": "Mismagius GL",
-      "set_name": "Pt2: Bonds to the End of Time",
-      "rarity": "Holo Rare",
-      "yen_increase": 34170,
-      "checked_date": "2026-11-29",
-      "old_price": 145.82,
-      "new_price": 360.0,
-      "change_pct": 146.9,
-      "change_pct_30d": 148.3,
-      "old_price_30d": 145.0,
-      "old_date_30d": "2026-10-30",
-      "old_date": "2026-09-12",
-      "trend": "spike",
-      "chart": [
-        {
-          "date": "2026-09-12",
-          "price": 145.82
-        },
-        {
-          "date": "2026-10-19",
-          "price": 360.0
-        },
-        {
-          "date": "2026-10-26",
-          "price": 108.0
-        },
-        {
-          "date": "2026-10-30",
-          "price": 145.0
-        },
-        {
-          "date": "2026-11-23",
-          "price": 360.0
-        }
-      ],
-      "sales_count_90d": 5,
-      "sales_count_30d": 2,
-      "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/607175_in_200x200.jpg"
-    },
-    {
       "character": "ランドロス",
       "market": "海外(英語版)",
       "market_key": "overseas",
@@ -4499,6 +4397,49 @@
       "sales_count_90d": 5,
       "sales_count_30d": 1,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/612850_in_200x200.jpg"
+    },
+    {
+      "character": "ムウマージ",
+      "market": "日本版",
+      "market_key": "japan",
+      "card_name": "Mismagius GL",
+      "set_name": "Pt2: Bonds to the End of Time",
+      "rarity": "Holo Rare",
+      "yen_increase": 34423,
+      "checked_date": "2026-12-05",
+      "old_price": 146.26,
+      "new_price": 360.0,
+      "change_pct": 146.1,
+      "change_pct_30d": 148.3,
+      "old_price_30d": 145.0,
+      "old_date_30d": "2026-10-30",
+      "old_date": "2026-09-12",
+      "trend": "spike",
+      "chart": [
+        {
+          "date": "2026-09-12",
+          "price": 146.26
+        },
+        {
+          "date": "2026-10-19",
+          "price": 360.0
+        },
+        {
+          "date": "2026-10-26",
+          "price": 108.0
+        },
+        {
+          "date": "2026-10-30",
+          "price": 145.0
+        },
+        {
+          "date": "2026-11-23",
+          "price": 360.0
+        }
+      ],
+      "sales_count_90d": 5,
+      "sales_count_30d": 1,
+      "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/607175_in_200x200.jpg"
     },
     {
       "character": "バクフーン",
@@ -4798,77 +4739,6 @@
       "sales_count_90d": 9,
       "sales_count_30d": 0,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/607833_in_200x200.jpg"
-    },
-    {
-      "character": "エアームド",
-      "market": "日本版",
-      "market_key": "japan",
-      "card_name": "Falkner's Skarmory",
-      "set_name": "Pokemon VS",
-      "rarity": "Holo Rare",
-      "yen_increase": 162775,
-      "checked_date": "2026-11-29",
-      "old_price": 729.71,
-      "new_price": 1749.99,
-      "change_pct": 139.8,
-      "change_pct_30d": 0.0,
-      "old_price_30d": 1749.99,
-      "old_date_30d": "2026-10-17",
-      "old_date": "2026-08-29",
-      "trend": "mixed",
-      "chart": [
-        {
-          "date": "2026-08-24",
-          "price": 700.0
-        },
-        {
-          "date": "2026-08-29",
-          "price": 729.71
-        },
-        {
-          "date": "2026-09-01",
-          "price": 900.0
-        },
-        {
-          "date": "2026-09-06",
-          "price": 841.0
-        },
-        {
-          "date": "2026-09-09",
-          "price": 840.0
-        },
-        {
-          "date": "2026-09-14",
-          "price": 899.99
-        },
-        {
-          "date": "2026-09-15",
-          "price": 849.99
-        },
-        {
-          "date": "2026-09-21",
-          "price": 790.0
-        },
-        {
-          "date": "2026-09-25",
-          "price": 846.02
-        },
-        {
-          "date": "2026-09-26",
-          "price": 985.0
-        },
-        {
-          "date": "2026-10-16",
-          "price": 1131.16
-        },
-        {
-          "date": "2026-10-17",
-          "price": 1749.99
-        }
-      ],
-      "sales_count_90d": 12,
-      "sales_count_30d": 0,
-      "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/618738_in_200x200.jpg"
     },
     {
       "character": "シャワーズ",
@@ -6333,15 +6203,15 @@
       "card_name": "Butterfree",
       "set_name": "Jungle",
       "rarity": "Uncommon",
-      "yen_increase": 79772,
-      "checked_date": "2026-11-29",
-      "old_price": 449.99,
+      "yen_increase": 80525,
+      "checked_date": "2026-12-05",
+      "old_price": 450.0,
       "new_price": 950.0,
       "change_pct": 111.1,
-      "change_pct_30d": 52.0,
-      "old_price_30d": 625.0,
-      "old_date_30d": "2026-10-27",
-      "old_date": "2026-08-29",
+      "change_pct_30d": 11.8,
+      "old_price_30d": 850.0,
+      "old_date_30d": "2026-11-03",
+      "old_date": "2026-09-02",
       "trend": "sustained",
       "chart": [
         {
@@ -6374,7 +6244,7 @@
         },
         {
           "date": "2026-10-11",
-          "price": 526.85
+          "price": 528.04
         },
         {
           "date": "2026-10-19",
@@ -6405,8 +6275,8 @@
           "price": 950.0
         }
       ],
-      "sales_count_90d": 14,
-      "sales_count_30d": 6,
+      "sales_count_90d": 13,
+      "sales_count_30d": 3,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/45136_in_200x200.jpg"
     },
     {
@@ -6562,6 +6432,73 @@
       "sales_count_90d": 9,
       "sales_count_30d": 0,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/601644_in_200x200.jpg"
+    },
+    {
+      "character": "エアームド",
+      "market": "日本版",
+      "market_key": "japan",
+      "card_name": "Falkner's Skarmory",
+      "set_name": "Pokemon VS",
+      "rarity": "Holo Rare",
+      "yen_increase": 146393,
+      "checked_date": "2026-12-05",
+      "old_price": 841.0,
+      "new_price": 1749.99,
+      "change_pct": 108.1,
+      "change_pct_30d": 0.0,
+      "old_price_30d": 1749.99,
+      "old_date_30d": "2026-10-17",
+      "old_date": "2026-09-06",
+      "trend": "mixed",
+      "chart": [
+        {
+          "date": "2026-08-29",
+          "price": 729.71
+        },
+        {
+          "date": "2026-09-01",
+          "price": 900.0
+        },
+        {
+          "date": "2026-09-06",
+          "price": 841.0
+        },
+        {
+          "date": "2026-09-09",
+          "price": 840.0
+        },
+        {
+          "date": "2026-09-14",
+          "price": 899.99
+        },
+        {
+          "date": "2026-09-15",
+          "price": 849.99
+        },
+        {
+          "date": "2026-09-21",
+          "price": 790.0
+        },
+        {
+          "date": "2026-09-25",
+          "price": 846.02
+        },
+        {
+          "date": "2026-09-26",
+          "price": 985.0
+        },
+        {
+          "date": "2026-10-16",
+          "price": 1125.37
+        },
+        {
+          "date": "2026-10-17",
+          "price": 1749.99
+        }
+      ],
+      "sales_count_90d": 11,
+      "sales_count_30d": 0,
+      "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/618738_in_200x200.jpg"
     },
     {
       "character": "ディアルガ",
@@ -9887,121 +9824,6 @@
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/550219_in_200x200.jpg"
     },
     {
-      "character": "ムウマージ",
-      "market": "日本版",
-      "market_key": "japan",
-      "card_name": "Mismagius - 083/073",
-      "set_name": "SV1a: Triplet Beat",
-      "rarity": "Art Rare",
-      "yen_increase_30d": 5392,
-      "checked_date": "2026-11-29",
-      "old_price": 40.0,
-      "new_price": 71.0,
-      "change_pct": 77.5,
-      "change_pct_30d": 90.9,
-      "old_price_30d": 37.2,
-      "old_date_30d": "2026-10-26",
-      "old_date": "2026-08-26",
-      "trend": "spike",
-      "chart": [
-        {
-          "date": "2026-08-23",
-          "price": 59.99
-        },
-        {
-          "date": "2026-08-25",
-          "price": 59.0
-        },
-        {
-          "date": "2026-08-26",
-          "price": 40.0
-        },
-        {
-          "date": "2026-09-02",
-          "price": 69.0
-        },
-        {
-          "date": "2026-09-09",
-          "price": 38.9
-        },
-        {
-          "date": "2026-09-10",
-          "price": 34.0
-        },
-        {
-          "date": "2026-09-15",
-          "price": 41.0
-        },
-        {
-          "date": "2026-09-22",
-          "price": 38.0
-        },
-        {
-          "date": "2026-09-26",
-          "price": 44.99
-        },
-        {
-          "date": "2026-09-30",
-          "price": 54.99
-        },
-        {
-          "date": "2026-10-09",
-          "price": 72.0
-        },
-        {
-          "date": "2026-10-10",
-          "price": 66.0
-        },
-        {
-          "date": "2026-10-11",
-          "price": 65.0
-        },
-        {
-          "date": "2026-10-26",
-          "price": 37.2
-        },
-        {
-          "date": "2026-11-01",
-          "price": 50.0
-        },
-        {
-          "date": "2026-11-02",
-          "price": 46.8
-        },
-        {
-          "date": "2026-11-03",
-          "price": 44.0
-        },
-        {
-          "date": "2026-11-08",
-          "price": 37.33
-        },
-        {
-          "date": "2026-11-09",
-          "price": 45.6
-        },
-        {
-          "date": "2026-11-12",
-          "price": 37.0
-        },
-        {
-          "date": "2026-11-19",
-          "price": 40.0
-        },
-        {
-          "date": "2026-11-23",
-          "price": 72.99
-        },
-        {
-          "date": "2026-11-25",
-          "price": 71.0
-        }
-      ],
-      "sales_count_90d": 22,
-      "sales_count_30d": 11,
-      "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/568206_in_200x200.jpg"
-    },
-    {
       "character": "サーナイト",
       "market": "海外(英語版)",
       "market_key": "overseas",
@@ -10418,6 +10240,129 @@
       "sales_count_90d": 35,
       "sales_count_30d": 12,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/587826_in_200x200.jpg"
+    },
+    {
+      "character": "ムウマージ",
+      "market": "海外(英語版)",
+      "market_key": "overseas",
+      "card_name": "Mismagius - 212/193",
+      "set_name": "SV02: Paldea Evolved",
+      "rarity": "Illustration Rare",
+      "yen_increase_30d": 31888,
+      "checked_date": "2026-12-05",
+      "old_price": 399.99,
+      "new_price": 450.0,
+      "change_pct": 12.5,
+      "change_pct_30d": 78.6,
+      "old_price_30d": 252.0,
+      "old_date_30d": "2026-11-02",
+      "old_date": "2026-09-03",
+      "trend": "spike",
+      "chart": [
+        {
+          "date": "2026-08-29",
+          "price": 450.0
+        },
+        {
+          "date": "2026-09-03",
+          "price": 399.99
+        },
+        {
+          "date": "2026-09-10",
+          "price": 377.0
+        },
+        {
+          "date": "2026-09-13",
+          "price": 365.0
+        },
+        {
+          "date": "2026-09-18",
+          "price": 414.95
+        },
+        {
+          "date": "2026-09-19",
+          "price": 398.99
+        },
+        {
+          "date": "2026-09-21",
+          "price": 392.0
+        },
+        {
+          "date": "2026-09-27",
+          "price": 412.5
+        },
+        {
+          "date": "2026-09-28",
+          "price": 459.99
+        },
+        {
+          "date": "2026-10-05",
+          "price": 300.0
+        },
+        {
+          "date": "2026-10-07",
+          "price": 280.0
+        },
+        {
+          "date": "2026-10-10",
+          "price": 201.0
+        },
+        {
+          "date": "2026-10-12",
+          "price": 290.0
+        },
+        {
+          "date": "2026-10-19",
+          "price": 234.0
+        },
+        {
+          "date": "2026-10-28",
+          "price": 365.0
+        },
+        {
+          "date": "2026-11-01",
+          "price": 320.0
+        },
+        {
+          "date": "2026-11-02",
+          "price": 252.0
+        },
+        {
+          "date": "2026-11-07",
+          "price": 415.95
+        },
+        {
+          "date": "2026-11-09",
+          "price": 415.0
+        },
+        {
+          "date": "2026-11-14",
+          "price": 409.0
+        },
+        {
+          "date": "2026-11-15",
+          "price": 415.0
+        },
+        {
+          "date": "2026-11-20",
+          "price": 409.0
+        },
+        {
+          "date": "2026-11-24",
+          "price": 364.0
+        },
+        {
+          "date": "2026-11-29",
+          "price": 469.99
+        },
+        {
+          "date": "2026-12-02",
+          "price": 450.0
+        }
+      ],
+      "sales_count_90d": 25,
+      "sales_count_30d": 8,
+      "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/497615_in_200x200.jpg"
     },
     {
       "character": "ウインディ",
@@ -11498,225 +11443,6 @@
       "sales_count_90d": 27,
       "sales_count_30d": 9,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/632985_in_200x200.jpg"
-    },
-    {
-      "character": "ルンパッパ",
-      "market": "日本版",
-      "market_key": "japan",
-      "card_name": "Ludicolo - 081/080",
-      "set_name": "M2: Inferno X",
-      "rarity": "Art Rare",
-      "yen_increase_30d": 3189,
-      "checked_date": "2026-11-29",
-      "old_price": 23.25,
-      "new_price": 49.99,
-      "change_pct": 115.0,
-      "change_pct_30d": 66.7,
-      "old_price_30d": 30.0,
-      "old_date_30d": "2026-10-29",
-      "old_date": "2026-08-31",
-      "trend": "spike",
-      "chart": [
-        {
-          "date": "2026-08-22",
-          "price": 34.0
-        },
-        {
-          "date": "2026-08-23",
-          "price": 27.75
-        },
-        {
-          "date": "2026-08-24",
-          "price": 19.0
-        },
-        {
-          "date": "2026-08-25",
-          "price": 31.0
-        },
-        {
-          "date": "2026-08-26",
-          "price": 26.83
-        },
-        {
-          "date": "2026-08-27",
-          "price": 24.5
-        },
-        {
-          "date": "2026-08-28",
-          "price": 35.0
-        },
-        {
-          "date": "2026-08-29",
-          "price": 24.5
-        },
-        {
-          "date": "2026-08-30",
-          "price": 22.33
-        },
-        {
-          "date": "2026-08-31",
-          "price": 23.25
-        },
-        {
-          "date": "2026-09-02",
-          "price": 24.75
-        },
-        {
-          "date": "2026-09-04",
-          "price": 30.99
-        },
-        {
-          "date": "2026-09-06",
-          "price": 22.01
-        },
-        {
-          "date": "2026-09-07",
-          "price": 45.0
-        },
-        {
-          "date": "2026-09-08",
-          "price": 22.5
-        },
-        {
-          "date": "2026-09-09",
-          "price": 39.99
-        },
-        {
-          "date": "2026-09-13",
-          "price": 25.19
-        },
-        {
-          "date": "2026-09-15",
-          "price": 27.99
-        },
-        {
-          "date": "2026-09-18",
-          "price": 27.0
-        },
-        {
-          "date": "2026-09-23",
-          "price": 23.75
-        },
-        {
-          "date": "2026-09-24",
-          "price": 24.67
-        },
-        {
-          "date": "2026-09-26",
-          "price": 23.5
-        },
-        {
-          "date": "2026-09-27",
-          "price": 16.0
-        },
-        {
-          "date": "2026-09-29",
-          "price": 23.0
-        },
-        {
-          "date": "2026-10-01",
-          "price": 26.25
-        },
-        {
-          "date": "2026-10-05",
-          "price": 25.94
-        },
-        {
-          "date": "2026-10-06",
-          "price": 26.0
-        },
-        {
-          "date": "2026-10-08",
-          "price": 29.0
-        },
-        {
-          "date": "2026-10-09",
-          "price": 45.0
-        },
-        {
-          "date": "2026-10-10",
-          "price": 34.99
-        },
-        {
-          "date": "2026-10-12",
-          "price": 35.0
-        },
-        {
-          "date": "2026-10-13",
-          "price": 26.0
-        },
-        {
-          "date": "2026-10-15",
-          "price": 24.75
-        },
-        {
-          "date": "2026-10-16",
-          "price": 33.5
-        },
-        {
-          "date": "2026-10-17",
-          "price": 25.38
-        },
-        {
-          "date": "2026-10-18",
-          "price": 23.58
-        },
-        {
-          "date": "2026-10-26",
-          "price": 31.0
-        },
-        {
-          "date": "2026-10-29",
-          "price": 30.0
-        },
-        {
-          "date": "2026-11-02",
-          "price": 28.33
-        },
-        {
-          "date": "2026-11-05",
-          "price": 32.0
-        },
-        {
-          "date": "2026-11-09",
-          "price": 45.5
-        },
-        {
-          "date": "2026-11-10",
-          "price": 15.5
-        },
-        {
-          "date": "2026-11-11",
-          "price": 45.87
-        },
-        {
-          "date": "2026-11-16",
-          "price": 29.99
-        },
-        {
-          "date": "2026-11-18",
-          "price": 25.0
-        },
-        {
-          "date": "2026-11-20",
-          "price": 40.0
-        },
-        {
-          "date": "2026-11-24",
-          "price": 11.44
-        },
-        {
-          "date": "2026-11-26",
-          "price": 10.0
-        },
-        {
-          "date": "2026-11-28",
-          "price": 49.99
-        }
-      ],
-      "sales_count_90d": 59,
-      "sales_count_30d": 13,
-      "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/655860_in_200x200.jpg"
     },
     {
       "character": "プリン",
@@ -14298,6 +14024,113 @@
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/478059_in_200x200.jpg"
     },
     {
+      "character": "ムウマージ",
+      "market": "日本版",
+      "market_key": "japan",
+      "card_name": "Mismagius - 083/073",
+      "set_name": "SV1a: Triplet Beat",
+      "rarity": "Art Rare",
+      "yen_increase_30d": 3140,
+      "checked_date": "2026-12-05",
+      "old_price": 69.0,
+      "new_price": 63.5,
+      "change_pct": -8.0,
+      "change_pct_30d": 44.3,
+      "old_price_30d": 44.0,
+      "old_date_30d": "2026-11-03",
+      "old_date": "2026-09-02",
+      "trend": "unknown",
+      "chart": [
+        {
+          "date": "2026-09-02",
+          "price": 69.0
+        },
+        {
+          "date": "2026-09-09",
+          "price": 38.9
+        },
+        {
+          "date": "2026-09-10",
+          "price": 34.0
+        },
+        {
+          "date": "2026-09-15",
+          "price": 41.0
+        },
+        {
+          "date": "2026-09-22",
+          "price": 38.0
+        },
+        {
+          "date": "2026-09-26",
+          "price": 44.99
+        },
+        {
+          "date": "2026-09-30",
+          "price": 54.99
+        },
+        {
+          "date": "2026-10-09",
+          "price": 72.0
+        },
+        {
+          "date": "2026-10-10",
+          "price": 66.0
+        },
+        {
+          "date": "2026-10-11",
+          "price": 65.0
+        },
+        {
+          "date": "2026-10-26",
+          "price": 37.2
+        },
+        {
+          "date": "2026-11-01",
+          "price": 50.0
+        },
+        {
+          "date": "2026-11-02",
+          "price": 46.8
+        },
+        {
+          "date": "2026-11-03",
+          "price": 44.0
+        },
+        {
+          "date": "2026-11-08",
+          "price": 37.33
+        },
+        {
+          "date": "2026-11-09",
+          "price": 45.6
+        },
+        {
+          "date": "2026-11-12",
+          "price": 37.0
+        },
+        {
+          "date": "2026-11-19",
+          "price": 40.0
+        },
+        {
+          "date": "2026-11-23",
+          "price": 72.99
+        },
+        {
+          "date": "2026-11-25",
+          "price": 71.0
+        },
+        {
+          "date": "2026-12-03",
+          "price": 63.5
+        }
+      ],
+      "sales_count_90d": 23,
+      "sales_count_30d": 10,
+      "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/568206_in_200x200.jpg"
+    },
+    {
       "character": "ハッサム",
       "market": "海外(英語版)",
       "market_key": "overseas",
@@ -15855,6 +15688,85 @@
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/674433_in_200x200.jpg"
     },
     {
+      "character": "ユクシー",
+      "market": "日本版",
+      "market_key": "japan",
+      "card_name": "Uxie LV.X",
+      "set_name": "DP5: Cry from the Mysterious",
+      "rarity": "Holo Rare",
+      "yen_increase_30d": 38650,
+      "checked_date": "2026-12-05",
+      "old_price": 690.0,
+      "new_price": 899.99,
+      "change_pct": 30.4,
+      "change_pct_30d": 36.4,
+      "old_price_30d": 660.0,
+      "old_date_30d": "2026-10-26",
+      "old_date": "2026-09-16",
+      "trend": "spike",
+      "chart": [
+        {
+          "date": "2026-09-16",
+          "price": 690.0
+        },
+        {
+          "date": "2026-09-22",
+          "price": 1000.0
+        },
+        {
+          "date": "2026-09-25",
+          "price": 699.0
+        },
+        {
+          "date": "2026-09-28",
+          "price": 960.0
+        },
+        {
+          "date": "2026-09-30",
+          "price": 899.99
+        },
+        {
+          "date": "2026-10-02",
+          "price": 937.0
+        },
+        {
+          "date": "2026-10-03",
+          "price": 165.0
+        },
+        {
+          "date": "2026-10-18",
+          "price": 3617.0
+        },
+        {
+          "date": "2026-10-20",
+          "price": 1118.0
+        },
+        {
+          "date": "2026-10-21",
+          "price": 1050.0
+        },
+        {
+          "date": "2026-10-26",
+          "price": 660.0
+        },
+        {
+          "date": "2026-11-06",
+          "price": 760.0
+        },
+        {
+          "date": "2026-11-08",
+          "price": 1025.0
+        },
+        {
+          "date": "2026-11-29",
+          "price": 899.99
+        }
+      ],
+      "sales_count_90d": 14,
+      "sales_count_30d": 3,
+      "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/606942_in_200x200.jpg"
+    },
+    {
       "character": "セレビィ",
       "market": "海外(英語版)",
       "market_key": "overseas",
@@ -16379,6 +16291,69 @@
       "sales_count_90d": 22,
       "sales_count_30d": 8,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/571920_in_200x200.jpg"
+    },
+    {
+      "character": "バタフリー",
+      "market": "海外(英語版)",
+      "market_key": "overseas",
+      "card_name": "Butterfree V (Full Art)",
+      "set_name": "SWSH03: Darkness Ablaze",
+      "rarity": "Ultra Rare",
+      "yen_increase_30d": 4025,
+      "checked_date": "2026-12-05",
+      "old_price": 74.99,
+      "new_price": 99.99,
+      "change_pct": 33.3,
+      "change_pct_30d": 33.3,
+      "old_price_30d": 75.0,
+      "old_date_30d": "2026-11-03",
+      "old_date": "2026-09-09",
+      "trend": "spike",
+      "chart": [
+        {
+          "date": "2026-09-09",
+          "price": 74.99
+        },
+        {
+          "date": "2026-10-13",
+          "price": 72.5
+        },
+        {
+          "date": "2026-10-26",
+          "price": 45.69
+        },
+        {
+          "date": "2026-10-27",
+          "price": 89.4
+        },
+        {
+          "date": "2026-10-29",
+          "price": 94.52
+        },
+        {
+          "date": "2026-11-03",
+          "price": 75.0
+        },
+        {
+          "date": "2026-11-09",
+          "price": 79.99
+        },
+        {
+          "date": "2026-11-10",
+          "price": 100.0
+        },
+        {
+          "date": "2026-11-16",
+          "price": 79.99
+        },
+        {
+          "date": "2026-11-27",
+          "price": 99.99
+        }
+      ],
+      "sales_count_90d": 12,
+      "sales_count_30d": 4,
+      "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/219297_in_200x200.jpg"
     },
     {
       "character": "ニンフィア",
