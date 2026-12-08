@@ -9,7 +9,7 @@
   "watchlist_min_yen_increase_30d": 3000,
   "watchlist_min_sales_count_30d": 3,
   "usd_jpy_rate": 160.43,
-  "checked_characters": 20,
+  "checked_characters": 40,
   "total_characters": 301,
   "stopped_early": false,
   "psa10_data_found": true,
@@ -4720,8 +4720,8 @@
       "card_name": "Alakazam",
       "set_name": "Expansion Pack",
       "rarity": "Holo Rare",
-      "yen_increase": 160245,
-      "checked_date": "2026-12-05",
+      "yen_increase": 159628,
+      "checked_date": "2026-12-08",
       "old_price": 710.0,
       "new_price": 1705.0,
       "change_pct": 140.1,
@@ -7462,6 +7462,37 @@
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/617447_in_200x200.jpg"
     },
     {
+      "character": "リオル",
+      "market": "日本版",
+      "market_key": "japan",
+      "card_name": "Riolu",
+      "set_name": "EX Battle Boost",
+      "rarity": "None",
+      "yen_increase_30d": 62940,
+      "checked_date": "2026-12-08",
+      "old_price": 91.0,
+      "new_price": 483.32,
+      "change_pct": 431.1,
+      "change_pct_30d": 431.1,
+      "old_price_30d": 91.0,
+      "old_date_30d": "2026-09-02",
+      "old_date": "2026-09-02",
+      "trend": "spike",
+      "chart": [
+        {
+          "date": "2026-09-02",
+          "price": 91.0
+        },
+        {
+          "date": "2026-11-16",
+          "price": 483.32
+        }
+      ],
+      "sales_count_90d": 3,
+      "sales_count_30d": 3,
+      "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/603042_in_200x200.jpg"
+    },
+    {
       "character": "テールナー",
       "market": "日本版",
       "market_key": "japan",
@@ -9805,6 +9836,57 @@
       "sales_count_90d": 14,
       "sales_count_30d": 3,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/575827_in_200x200.jpg"
+    },
+    {
+      "character": "シキジカ（はるのすがた）",
+      "market": "日本版",
+      "market_key": "japan",
+      "card_name": "Deerling - 091/086",
+      "set_name": "SV11W: White Flare",
+      "rarity": "Art Rare",
+      "yen_increase_30d": 3818,
+      "checked_date": "2026-12-08",
+      "old_price": 26.0,
+      "new_price": 46.8,
+      "change_pct": 80.0,
+      "change_pct_30d": 103.5,
+      "old_price_30d": 23.0,
+      "old_date_30d": "2026-11-08",
+      "old_date": "2026-09-13",
+      "trend": "spike",
+      "chart": [
+        {
+          "date": "2026-09-13",
+          "price": 26.0
+        },
+        {
+          "date": "2026-10-02",
+          "price": 42.0
+        },
+        {
+          "date": "2026-10-13",
+          "price": 50.0
+        },
+        {
+          "date": "2026-10-15",
+          "price": 50.0
+        },
+        {
+          "date": "2026-10-16",
+          "price": 50.0
+        },
+        {
+          "date": "2026-11-08",
+          "price": 23.0
+        },
+        {
+          "date": "2026-11-20",
+          "price": 46.8
+        }
+      ],
+      "sales_count_90d": 9,
+      "sales_count_30d": 3,
+      "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/636644_in_200x200.jpg"
     },
     {
       "character": "ウォーグル",
@@ -12872,6 +12954,57 @@
       "sales_count_90d": 22,
       "sales_count_30d": 5,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/106990_in_200x200.jpg"
+    },
+    {
+      "character": "フーディン",
+      "market": "日本版",
+      "market_key": "japan",
+      "card_name": "M Alakazam EX",
+      "set_name": "SM: The Best of XY",
+      "rarity": "None",
+      "yen_increase_30d": 12704,
+      "checked_date": "2026-12-08",
+      "old_price": 121.0,
+      "new_price": 230.44,
+      "change_pct": 90.4,
+      "change_pct_30d": 52.4,
+      "old_price_30d": 151.25,
+      "old_date_30d": "2026-11-01",
+      "old_date": "2026-09-22",
+      "trend": "spike",
+      "chart": [
+        {
+          "date": "2026-09-22",
+          "price": 121.0
+        },
+        {
+          "date": "2026-10-04",
+          "price": 119.99
+        },
+        {
+          "date": "2026-10-30",
+          "price": 160.0
+        },
+        {
+          "date": "2026-11-01",
+          "price": 151.25
+        },
+        {
+          "date": "2026-11-10",
+          "price": 113.57
+        },
+        {
+          "date": "2026-12-01",
+          "price": 115.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 230.44
+        }
+      ],
+      "sales_count_90d": 8,
+      "sales_count_30d": 3,
+      "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/598701_in_200x200.jpg"
     },
     {
       "character": "アブソル",
@@ -16838,6 +16971,89 @@
       "sales_count_90d": 26,
       "sales_count_30d": 11,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/241672_in_200x200.jpg"
+    },
+    {
+      "character": "ゴクリン",
+      "market": "海外(英語版)",
+      "market_key": "overseas",
+      "card_name": "Gulpin - 154/142",
+      "set_name": "SV07: Stellar Crown",
+      "rarity": "Illustration Rare",
+      "yen_increase_30d": 4187,
+      "checked_date": "2026-12-08",
+      "old_price": 102.5,
+      "new_price": 105.0,
+      "change_pct": 2.4,
+      "change_pct_30d": 33.1,
+      "old_price_30d": 78.9,
+      "old_date_30d": "2026-11-08",
+      "old_date": "2026-09-06",
+      "trend": "spike",
+      "chart": [
+        {
+          "date": "2026-09-01",
+          "price": 130.0
+        },
+        {
+          "date": "2026-09-05",
+          "price": 100.0
+        },
+        {
+          "date": "2026-09-06",
+          "price": 102.5
+        },
+        {
+          "date": "2026-10-03",
+          "price": 117.5
+        },
+        {
+          "date": "2026-10-07",
+          "price": 100.0
+        },
+        {
+          "date": "2026-10-21",
+          "price": 109.58
+        },
+        {
+          "date": "2026-10-23",
+          "price": 112.5
+        },
+        {
+          "date": "2026-10-27",
+          "price": 97.41
+        },
+        {
+          "date": "2026-11-08",
+          "price": 78.9
+        },
+        {
+          "date": "2026-11-11",
+          "price": 77.0
+        },
+        {
+          "date": "2026-11-14",
+          "price": 110.0
+        },
+        {
+          "date": "2026-11-15",
+          "price": 87.0
+        },
+        {
+          "date": "2026-11-18",
+          "price": 145.0
+        },
+        {
+          "date": "2026-11-28",
+          "price": 125.7
+        },
+        {
+          "date": "2026-12-04",
+          "price": 105.0
+        }
+      ],
+      "sales_count_90d": 15,
+      "sales_count_30d": 8,
+      "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/567439_in_200x200.jpg"
     },
     {
       "character": "ゼクロム",
