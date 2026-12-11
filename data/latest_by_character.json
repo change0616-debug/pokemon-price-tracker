@@ -407,14 +407,14 @@
     "card_name": "Alakazam",
     "set_name": "Expansion Pack",
     "rarity": "Holo Rare",
-    "yen_increase": 159628,
-    "checked_date": "2026-12-08",
+    "yen_increase": 160394,
+    "checked_date": "2026-12-11",
     "old_price": 710.0,
     "new_price": 1705.0,
     "change_pct": 140.1,
-    "change_pct_30d": -9.3,
-    "old_price_30d": 1880.55,
-    "old_date_30d": "2026-10-28",
+    "change_pct_30d": -1.2,
+    "old_price_30d": 1725.0,
+    "old_date_30d": "2026-11-09",
     "old_date": "2026-09-05",
     "trend": "mixed",
     "chart": [
@@ -480,7 +480,7 @@
       }
     ],
     "sales_count_90d": 15,
-    "sales_count_30d": 5,
+    "sales_count_30d": 4,
     "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/575601_in_200x200.jpg"
   },
   "ギャロップ|overseas": {
@@ -7141,5 +7141,64 @@
     "sales_count_90d": 7,
     "sales_count_30d": 0,
     "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/608243_in_200x200.jpg"
+  },
+  "カモネギ|overseas": {
+    "character": "カモネギ",
+    "market": "海外(英語版)",
+    "market_key": "overseas",
+    "card_name": "Farfetch'd",
+    "set_name": "Base Set",
+    "rarity": "Uncommon",
+    "yen_increase": 44328,
+    "checked_date": "2026-12-11",
+    "old_price": 125.0,
+    "new_price": 399.99,
+    "change_pct": 220.0,
+    "change_pct_30d": 97.5,
+    "old_price_30d": 202.5,
+    "old_date_30d": "2026-11-07",
+    "old_date": "2026-09-19",
+    "trend": "spike",
+    "chart": [
+      {
+        "date": "2026-09-19",
+        "price": 125.0
+      },
+      {
+        "date": "2026-09-28",
+        "price": 144.0
+      },
+      {
+        "date": "2026-10-04",
+        "price": 178.5
+      },
+      {
+        "date": "2026-10-05",
+        "price": 220.0
+      },
+      {
+        "date": "2026-10-09",
+        "price": 305.0
+      },
+      {
+        "date": "2026-11-06",
+        "price": 151.92
+      },
+      {
+        "date": "2026-11-07",
+        "price": 202.5
+      },
+      {
+        "date": "2026-11-15",
+        "price": 238.0
+      },
+      {
+        "date": "2026-12-08",
+        "price": 399.99
+      }
+    ],
+    "sales_count_90d": 9,
+    "sales_count_30d": 2,
+    "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/42368_in_200x200.jpg"
   }
 }
