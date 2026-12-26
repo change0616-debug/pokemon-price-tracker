@@ -9,7 +9,7 @@
   "watchlist_min_yen_increase_30d": 3000,
   "watchlist_min_sales_count_30d": 3,
   "usd_jpy_rate": 161.95,
-  "checked_characters": 20,
+  "checked_characters": 40,
   "total_characters": 301,
   "stopped_early": false,
   "psa10_data_found": true,
@@ -1550,8 +1550,8 @@
       "card_name": "Farfetch'd",
       "set_name": "Base Set",
       "rarity": "Uncommon",
-      "yen_increase": 44460,
-      "checked_date": "2026-12-23",
+      "yen_increase": 44535,
+      "checked_date": "2026-12-26",
       "old_price": 125.0,
       "new_price": 399.99,
       "change_pct": 220.0,
@@ -1583,7 +1583,7 @@
         },
         {
           "date": "2026-11-06",
-          "price": 149.89
+          "price": 149.31
         },
         {
           "date": "2026-11-07",
@@ -3770,8 +3770,8 @@
       "card_name": "Alakazam",
       "set_name": "Expansion Pack",
       "rarity": "Holo Rare",
-      "yen_increase": 156830,
-      "checked_date": "2026-12-23",
+      "yen_increase": 157092,
+      "checked_date": "2026-12-26",
       "old_price": 735.0,
       "new_price": 1705.0,
       "change_pct": 132.0,
@@ -3781,10 +3781,6 @@
       "old_date": "2026-09-24",
       "trend": "mixed",
       "chart": [
-        {
-          "date": "2026-09-15",
-          "price": 1600.0
-        },
         {
           "date": "2026-09-19",
           "price": 2099.0
@@ -3838,7 +3834,7 @@
           "price": 1705.0
         }
       ],
-      "sales_count_90d": 11,
+      "sales_count_90d": 10,
       "sales_count_30d": 0,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/575601_in_200x200.jpg"
     },
@@ -6738,8 +6734,8 @@
       "card_name": "Riolu",
       "set_name": "XYG: Zygarde-EX Perfect Battle Deck",
       "rarity": "None",
-      "yen_increase_30d": 9458,
-      "checked_date": "2026-12-23",
+      "yen_increase_30d": 9474,
+      "checked_date": "2026-12-26",
       "old_price": 29.0,
       "new_price": 87.5,
       "change_pct": 201.7,
@@ -7799,6 +7795,77 @@
       "sales_count_90d": 5,
       "sales_count_30d": 3,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/89559_in_200x200.jpg"
+    },
+    {
+      "character": "キャタピー",
+      "market": "海外(英語版)",
+      "market_key": "overseas",
+      "card_name": "Caterpie",
+      "set_name": "Base Set",
+      "rarity": "Common",
+      "yen_increase_30d": 18527,
+      "checked_date": "2026-12-26",
+      "old_price": 136.25,
+      "new_price": 220.0,
+      "change_pct": 61.5,
+      "change_pct_30d": 108.3,
+      "old_price_30d": 105.6,
+      "old_date_30d": "2026-11-16",
+      "old_date": "2026-09-18",
+      "trend": "spike",
+      "chart": [
+        {
+          "date": "2026-09-18",
+          "price": 136.25
+        },
+        {
+          "date": "2026-09-28",
+          "price": 105.6
+        },
+        {
+          "date": "2026-09-30",
+          "price": 110.09
+        },
+        {
+          "date": "2026-10-05",
+          "price": 120.0
+        },
+        {
+          "date": "2026-10-10",
+          "price": 129.99
+        },
+        {
+          "date": "2026-10-21",
+          "price": 250.0
+        },
+        {
+          "date": "2026-10-28",
+          "price": 147.99
+        },
+        {
+          "date": "2026-11-04",
+          "price": 500.0
+        },
+        {
+          "date": "2026-11-16",
+          "price": 105.6
+        },
+        {
+          "date": "2026-12-13",
+          "price": 177.5
+        },
+        {
+          "date": "2026-12-14",
+          "price": 98.4
+        },
+        {
+          "date": "2026-12-18",
+          "price": 220.0
+        }
+      ],
+      "sales_count_90d": 11,
+      "sales_count_30d": 3,
+      "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/42388_in_200x200.jpg"
     },
     {
       "character": "ユクシー",
@@ -10421,8 +10488,8 @@
       "card_name": "Vivillon - 193/191",
       "set_name": "SV08: Surging Sparks",
       "rarity": "Illustration Rare",
-      "yen_increase_30d": 3727,
-      "checked_date": "2026-12-23",
+      "yen_increase_30d": 3733,
+      "checked_date": "2026-12-26",
       "old_price": 71.0,
       "new_price": 60.0,
       "change_pct": -15.5,
@@ -10450,7 +10517,7 @@
         },
         {
           "date": "2026-10-22",
-          "price": 83.49
+          "price": 83.63
         },
         {
           "date": "2026-11-13",
@@ -15400,209 +15467,6 @@
       "sales_count_90d": 33,
       "sales_count_30d": 8,
       "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/201611_in_200x200.jpg"
-    },
-    {
-      "character": "フーディン",
-      "market": "日本版",
-      "market_key": "japan",
-      "card_name": "Alakazam ex - 203/165",
-      "set_name": "SV2a: Pokemon Card 151",
-      "rarity": "Special Art Rare",
-      "yen_increase_30d": 4365,
-      "checked_date": "2026-12-23",
-      "old_price": 117.5,
-      "new_price": 105.0,
-      "change_pct": -10.6,
-      "change_pct_30d": 34.6,
-      "old_price_30d": 78.0,
-      "old_date_30d": "2026-11-22",
-      "old_date": "2026-09-24",
-      "trend": "unknown",
-      "chart": [
-        {
-          "date": "2026-09-15",
-          "price": 148.49
-        },
-        {
-          "date": "2026-09-18",
-          "price": 141.09
-        },
-        {
-          "date": "2026-09-19",
-          "price": 230.0
-        },
-        {
-          "date": "2026-09-20",
-          "price": 114.19
-        },
-        {
-          "date": "2026-09-21",
-          "price": 115.2
-        },
-        {
-          "date": "2026-09-22",
-          "price": 124.99
-        },
-        {
-          "date": "2026-09-23",
-          "price": 105.0
-        },
-        {
-          "date": "2026-09-24",
-          "price": 117.5
-        },
-        {
-          "date": "2026-09-25",
-          "price": 127.5
-        },
-        {
-          "date": "2026-09-27",
-          "price": 98.0
-        },
-        {
-          "date": "2026-10-05",
-          "price": 125.54
-        },
-        {
-          "date": "2026-10-07",
-          "price": 114.96
-        },
-        {
-          "date": "2026-10-08",
-          "price": 115.0
-        },
-        {
-          "date": "2026-10-09",
-          "price": 150.0
-        },
-        {
-          "date": "2026-10-12",
-          "price": 121.81
-        },
-        {
-          "date": "2026-10-13",
-          "price": 103.67
-        },
-        {
-          "date": "2026-10-16",
-          "price": 116.16
-        },
-        {
-          "date": "2026-10-18",
-          "price": 156.0
-        },
-        {
-          "date": "2026-10-21",
-          "price": 110.0
-        },
-        {
-          "date": "2026-10-23",
-          "price": 124.99
-        },
-        {
-          "date": "2026-10-27",
-          "price": 110.0
-        },
-        {
-          "date": "2026-10-29",
-          "price": 129.99
-        },
-        {
-          "date": "2026-11-03",
-          "price": 124.59
-        },
-        {
-          "date": "2026-11-04",
-          "price": 91.96
-        },
-        {
-          "date": "2026-11-07",
-          "price": 110.0
-        },
-        {
-          "date": "2026-11-09",
-          "price": 117.49
-        },
-        {
-          "date": "2026-11-10",
-          "price": 110.0
-        },
-        {
-          "date": "2026-11-12",
-          "price": 125.0
-        },
-        {
-          "date": "2026-11-15",
-          "price": 114.99
-        },
-        {
-          "date": "2026-11-19",
-          "price": 135.25
-        },
-        {
-          "date": "2026-11-21",
-          "price": 141.63
-        },
-        {
-          "date": "2026-11-22",
-          "price": 78.0
-        },
-        {
-          "date": "2026-11-24",
-          "price": 110.0
-        },
-        {
-          "date": "2026-11-25",
-          "price": 100.0
-        },
-        {
-          "date": "2026-11-27",
-          "price": 95.0
-        },
-        {
-          "date": "2026-11-28",
-          "price": 75.5
-        },
-        {
-          "date": "2026-12-03",
-          "price": 97.28
-        },
-        {
-          "date": "2026-12-04",
-          "price": 100.0
-        },
-        {
-          "date": "2026-12-06",
-          "price": 83.0
-        },
-        {
-          "date": "2026-12-07",
-          "price": 132.0
-        },
-        {
-          "date": "2026-12-09",
-          "price": 171.0
-        },
-        {
-          "date": "2026-12-13",
-          "price": 77.67
-        },
-        {
-          "date": "2026-12-14",
-          "price": 102.16
-        },
-        {
-          "date": "2026-12-17",
-          "price": 80.99
-        },
-        {
-          "date": "2026-12-22",
-          "price": 105.0
-        }
-      ],
-      "sales_count_90d": 57,
-      "sales_count_30d": 16,
-      "image_url": "https://tcgplayer-cdn.tcgplayer.com/product/566546_in_200x200.jpg"
     },
     {
       "character": "アーボ",
